@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Gentium+Plus:wght@400;700&amp;family=Montserrat:ital,wght@0,600;1,600&amp;display=swap');
+
+@font-face {
+    font-family: BeautiqueDisplay;
+    src: url(BeautiqueDisplay-Light.woff2);
+    font-weight: 300;
+    font-display: fallback;
+}
+
+@font-face {
+    font-family: 'Averta';
+    src: url('Averta-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Averta';
+    src: url('Averta-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Averta';
+    src: url('Averta-Semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IvyPresto Headline';
+    src: url('IvyPrestoHeadline-Thin.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
